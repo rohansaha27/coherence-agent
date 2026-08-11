@@ -1,0 +1,15 @@
+# Never commit real application documents or generated reports.
+# These will contain personal data and should stay local only.
+documents/*
+!documents/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS junk
+.DS_Store
